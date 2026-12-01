@@ -23,6 +23,7 @@
 | [0137-single-number-ii](https://github.com/14Nandini/LeetCode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/14Nandini/LeetCode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/14Nandini/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0162-find-peak-element](https://github.com/14Nandini/LeetCode/tree/master/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/14Nandini/LeetCode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/14Nandini/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/14Nandini/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -298,6 +299,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/14Nandini/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/14Nandini/LeetCode/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/14Nandini/LeetCode/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/14Nandini/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/14Nandini/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/14Nandini/LeetCode/tree/master/0367-valid-perfect-square) |
