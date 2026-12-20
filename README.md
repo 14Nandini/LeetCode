@@ -25,6 +25,7 @@
 | [0139-word-break](https://github.com/14Nandini/LeetCode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/14Nandini/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/14Nandini/LeetCode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/14Nandini/LeetCode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/14Nandini/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/14Nandini/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -196,6 +197,7 @@
 | [0049-group-anagrams](https://github.com/14Nandini/LeetCode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/14Nandini/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/14Nandini/LeetCode/tree/master/0139-word-break) |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/14Nandini/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/14Nandini/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/14Nandini/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -219,6 +221,7 @@
 | [0049-group-anagrams](https://github.com/14Nandini/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/14Nandini/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/14Nandini/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/14Nandini/LeetCode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/14Nandini/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/14Nandini/LeetCode/tree/master/0242-valid-anagram) |
@@ -337,6 +340,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/14Nandini/LeetCode/tree/master/1512-number-of-good-pairs) |
 ## Memoization
 |  |
@@ -412,6 +416,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/14Nandini/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/14Nandini/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/14Nandini/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Binary Search Tree
 |  |
@@ -473,4 +478,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/14Nandini/LeetCode/tree/master/0202-happy-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/14Nandini/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
