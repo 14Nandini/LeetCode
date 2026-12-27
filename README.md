@@ -114,6 +114,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/14Nandini/LeetCode/tree/master/1837-sum-of-digits-in-base-k) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/14Nandini/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/14Nandini/LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2469-convert-the-temperature](https://github.com/14Nandini/LeetCode/tree/master/2469-convert-the-temperature) |
 | [2544-alternating-digit-sum](https://github.com/14Nandini/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [3360-stone-removal-game](https://github.com/14Nandini/LeetCode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/14Nandini/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
