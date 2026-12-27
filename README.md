@@ -120,6 +120,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/14Nandini/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3875-construct-uniform-parity-array-i](https://github.com/14Nandini/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/14Nandini/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/14Nandini/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -163,6 +164,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/14Nandini/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/14Nandini/LeetCode/tree/master/2337-move-pieces-to-obtain-a-string) |
 | [3174-clear-digits](https://github.com/14Nandini/LeetCode/tree/master/3174-clear-digits) |
+| [3894-traffic-signal-color](https://github.com/14Nandini/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -407,6 +409,7 @@
 | [0844-backspace-string-compare](https://github.com/14Nandini/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3174-clear-digits](https://github.com/14Nandini/LeetCode/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/14Nandini/LeetCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/14Nandini/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bubble Sort
 |  |
 | ------- |
