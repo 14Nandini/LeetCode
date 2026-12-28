@@ -153,6 +153,7 @@
 | [0709-to-lower-case](https://github.com/14Nandini/LeetCode/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/14Nandini/LeetCode/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/14Nandini/LeetCode/tree/master/0771-jewels-and-stones) |
+| [0824-goat-latin](https://github.com/14Nandini/LeetCode/tree/master/0824-goat-latin) |
 | [0844-backspace-string-compare](https://github.com/14Nandini/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/14Nandini/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/14Nandini/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
