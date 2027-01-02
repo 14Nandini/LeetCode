@@ -165,6 +165,7 @@
 | [1417-reformat-the-string](https://github.com/14Nandini/LeetCode/tree/master/1417-reformat-the-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/14Nandini/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/14Nandini/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/14Nandini/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1859-sorting-the-sentence](https://github.com/14Nandini/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/14Nandini/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/14Nandini/LeetCode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -233,6 +234,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/14Nandini/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/14Nandini/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/14Nandini/LeetCode/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/14Nandini/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/14Nandini/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
